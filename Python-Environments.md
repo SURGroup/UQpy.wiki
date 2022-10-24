@@ -119,7 +119,7 @@ pip install -r requirements.txt
 
 In most cases, problems occurring in virtual environments can be fixed by checking that all required packages are correctly installed, and when running the code the correct environment is activated. The complexity of handling dependency conflicts can quickly spiral out of control. If so the proposed solution usually is:
 
-- Nuke the old virtual environment.
+- Delete the old virtual environment.
 
 ```bash
 rm -r EnvironmentName/
