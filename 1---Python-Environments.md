@@ -1,3 +1,5 @@
+For a video presentation of the following content, please follow this [link](https://youtu.be/8x_nxLVq0Tc)
+
 # Python Virtual Environments
 
 [Python Virtual Environments: A Primer - Real Python](https://realpython.com/python-virtual-environments-a-primer/)
