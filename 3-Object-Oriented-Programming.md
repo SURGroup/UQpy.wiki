@@ -1,7 +1,3 @@
-# Object Oriented Programming
-
-Object-oriented programming is a programming paradigm that organizes code & data using entities called objects. 
-
 # Objects/Classes
 
 [Object-Oriented Programming (OOP) in Python 3 - Real Python](https://realpython.com/python3-object-oriented-programming/)
