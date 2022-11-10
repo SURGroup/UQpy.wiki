@@ -1,3 +1,5 @@
+For a video presentation of the following content, please follow this [link](https://youtu.be/5dZAN9_hQOk)
+
 # Debugging
 
 Debugging is the software development process that allows developers to identify their logical mistakes and pinpoint the conditions under which the it occurs. This allows them to correct their approach on the issue or in more complicated cases find a workaround to resolve them.
