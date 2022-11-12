@@ -1,3 +1,5 @@
+For a video presentation of the following content, please follow this [link](https://youtu.be/f472R218eEI)
+
 # Objects/Classes
 
 [Object-Oriented Programming (OOP) in Python 3 - Real Python](https://realpython.com/python3-object-oriented-programming/)
